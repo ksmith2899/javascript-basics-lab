@@ -1,0 +1,65 @@
+// ---------------------------
+// Declare and Use Variables
+// ---------------------------
+
+let studentName = "Kaleah Smith";
+let studentAge = 22;
+let isEnrolled = true;
+
+console.log("Student Name:", studentName);
+console.log("Student Age:", studentAge);
+console.log("Is Enrolled:", isEnrolled);
+
+// ---------------------------
+// Demonstrate Data Types
+// ---------------------------
+
+// String
+let favouriteFood = "Jerk Chicken";
+console.log("String example:", favouriteFood);
+
+// Number
+let numberExample = 10.5;
+console.log("Number example:", numberExample);
+
+// Boolean
+let isRaining = false;
+console.log("Boolean example:", isRaining);
+
+// Array
+let fruits = ["apple", "banana", "cherry"];
+console.log("Array example:", fruits);
+
+// Object
+let person = {
+    firstName: "John",
+    lastName: "Doe"
+};
+console.log("Object example:", person);
+
+// ---------------------------
+// Use Basic Operators
+// ---------------------------
+
+// Arithmetic Operators
+let num1 = 10;
+let num2 = 5;
+
+console.log("Addition:", num1 + num2);
+console.log("Subtraction:", num1 - num2);
+console.log("Multiplication:", num1 * num2);
+console.log("Division:", num1 / num2);
+
+// Comparison Operators
+console.log("Greater than:", num1 > num2);
+console.log("Less than:", num1 < num2);
+console.log("Equal to:", num1 === num2);
+console.log("Not equal:", num1 !== num2);
+
+// Logical Operators
+let a = true;
+let b = false;
+
+console.log("AND (&&):", a && b);
+console.log("OR (||):", a || b);
+console.log("NOT (!a):", !a);
